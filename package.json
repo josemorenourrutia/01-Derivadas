@@ -10,8 +10,15 @@
     "astro": "astro"
   },
   "dependencies": {
+    "@astrojs/preact": "^5.0.0",
     "@astrojs/starlight": "^0.38.1",
     "astro": "^6.0.1",
+    "katex": "^0.16.38",
+    "nerdamer": "^1.1.13",
+    "p5": "^2.2.2",
+    "preact": "^10.29.0",
+    "rehype-katex": "^7.0.1",
+    "remark-math": "^6.0.0",
     "sharp": "^0.34.2"
   }
 }
